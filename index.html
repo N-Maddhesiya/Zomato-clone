@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zomato Clone — NCR</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="nav">
+    <div class="nav-left">
+      <div class="logo">
+        <span class="logo-dot"></span>
+        <span class="logo-text">Zomato<span class="lite">Clone</span></span>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <button class="btn-outline">Sign in</button>
+      <button class="btn-primary">Sign up</button>
+    </div>
+  </header>
+
+  <!-- Hero / Search -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Order food from restaurants near NCR</h1>
+      <p class="sub">Explore restaurants, cafes & delivery partners</p>
+
+      <form class="search-bar" id="searchForm" onsubmit="return false;">
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <select id="locationSelect" aria-label="Select location">
+            <option value="ncr">NCR</option>
+            <option value="delhi">Delhi</option>
+            <option value="gurgaon">Gurgaon</option>
+            <option value="noida">Noida</option>
+            <option value="faridabad">Faridabad</option>
+          </select>
+        </div>
+
+        <div class="query">
+          <input id="searchInput" type="search" placeholder="Search for restaurants, cuisine or a dish" aria-label="Search">
+          <button id="searchBtn" class="btn-primary" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+        </div>
+      </form>
+
+      <!-- Top picks carousel -->
+      <div class="top-picks">
+        <h3>Top Picks</h3>
+        <div class="carousel" id="carousel">
+          <div class="carousel-track" id="carouselTrack"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main content: filters, listings, sidebar -->
+  <main class="container">
+    <aside class="filters">
+      <h4>Filters</h4>
+      <div class="filter-chips">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="fast">Fast Delivery</button>
+        <button class="chip" data-filter="rating">Top Rated</button>
+        <button class="chip" data-filter="pureveg">Pure Veg</button>
+        <button class="chip" data-filter="offers">Offers</button>
+      </div>
+
+      <div class="cuisine-list">
+        <h5>Cuisines</h5>
+        <label><input type="checkbox" name="cuisine" value="north"> North Indian</label>
+        <label><input type="checkbox" name="cuisine" value="south"> South Indian</label>
+        <label><input type="checkbox" name="cuisine" value="chinese"> Chinese</label>
+        <label><input type="checkbox" name="cuisine" value="italian"> Italian</label>
+      </div>
+    </aside>
+
+    <section class="listings" id="listings">
+      <!-- Restaurant cards are injected here by JavaScript -->
+    </section>
+
+    <aside class="sidebar">
+      <div class="city-card">
+        <h4>Popular Cities</h4>
+        <ul>
+          <li>Delhi</li>
+          <li>Gurgaon</li>
+          <li>Noida</li>
+          <li>Faridabad</li>
+          <li>Ghaziabad</li>
+        </ul>
+      </div>
+
+      <div class="promo">
+        <h4>Download App</h4>
+        <p>Get exclusive offers on the app</p>
+        <div class="badges">
+          <img src="https://picsum.photos/seed/play/120/40" alt="play-store">
+          <img src="https://picsum.photos/seed/app/120/40" alt="app-store">
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ — Zomato Clone demo. Images are placeholders from Picsum.</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
